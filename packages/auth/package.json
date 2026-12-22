@@ -21,7 +21,7 @@
     "@crm/email": "workspace:*",
     "@crm/observability": "workspace:*",
     "@crm/permissions": "workspace:*",
-    "better-auth": "1.7.7",
+    "better-auth": "1.7.16",
     "zod": "4.6.5",
     "drizzle-orm": "0.45.3"
   },
