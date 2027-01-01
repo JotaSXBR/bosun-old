@@ -15,24 +15,24 @@
     "test:coverage": "vitest run --passWithNoTests --coverage --exclude \"**/*.int.test.ts\" --exclude \"**/node_modules/**\""
   },
   "dependencies": {
-    "@better-auth/drizzle-adapter": "1.7.7",
+    "@better-auth/drizzle-adapter": "1.7.32",
     "@crm/config": "workspace:*",
     "@crm/db": "workspace:*",
     "@crm/email": "workspace:*",
     "@crm/observability": "workspace:*",
     "@crm/permissions": "workspace:*",
-    "better-auth": "1.7.7",
-    "zod": "4.6.5",
-    "drizzle-orm": "0.45.3"
+    "better-auth": "1.7.32",
+    "zod": "4.6.7",
+    "drizzle-orm": "0.45.4"
   },
   "devDependencies": {
     "@crm/eslint-config": "workspace:*",
     "@crm/tsconfig": "workspace:*",
     "@types/node": "^26",
     "eslint": "9.39.2",
-    "tsx": "4.23.15",
+    "tsx": "4.23.16",
     "typescript": "6.0.3",
-    "vitest": "5.0.3",
-    "@vitest/coverage-v8": "5.0.3"
+    "vitest": "5.1.2",
+    "@vitest/coverage-v8": "5.1.2"
   }
 }
